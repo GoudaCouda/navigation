@@ -3,7 +3,7 @@ import Future from './pages/Future';
 import Home from './pages/Home';
 import Origin from './pages/Origin';
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Navbar from './components/NavBar';
+import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 
 
